@@ -20,4 +20,4 @@ You can also find information about how to contribute to this project.
 * [[Setup, Requirements|contribute-setup]]
 * [[Using MINIJOE|contribute-minijoe]]
 * [[Using CCMLGen.py|contribute-modgen]]
-* [[Pull Requests|contibute-pull-request]
+* [[Pull Requests|contibute-pull-request]]
