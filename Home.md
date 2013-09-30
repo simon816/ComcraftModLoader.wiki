@@ -7,7 +7,7 @@ You can also find information about how to contribute to this project.
 ## Navigation
 ### Using The Mod Loader
 * **Developing Mods**
-    * Getting Started
+    * [Getting Started|develop-get-started]
     * Using the IDE
     * View the API docs
 * **Testing Mods**
