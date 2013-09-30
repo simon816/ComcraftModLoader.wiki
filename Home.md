@@ -1,4 +1,3 @@
-# Home
 Welcome to the Comcraft Mod Loader wiki!
 
 Here you will find documentation for developing, testing and deploying mods.
@@ -7,18 +6,18 @@ You can also find information about how to contribute to this project.
 ## Navigation
 ### Using The Mod Loader
 * **Developing Mods**
-    * [Getting Started|develop-get-started]
-    * Using the IDE
-    * View the API docs
+    * [[Getting Started|develop-get-started]]
+    * [[Using the IDE|develop-using-ide]]
+    * [[View the API docs|develop-apidocs]]
 * **Testing Mods**
-    * Compile your mod
-    * Test on your phone
-    * Test on the Oracle Java(TM) Platform Micro Edition SDK
+    * [[Compile your mod|test-compile]]
+    * [[Test on your phone|test-on-device]]
+    * [[Test on the Oracle Java(TM) Platform Micro Edition SDK|test-on-sdk]]
 * **Deploying Mods**
     * < Wiki note: TODO >
 
 ### Contributing To The Mod Loader
-* Setup, Requirements
-* Using MINIJOE
-* Using CCMLGen.py
-* Pull Requests
+* [[Setup, Requirements|contribute-setup]]
+* [[Using MINIJOE|contribute-minijoe]]
+* [[Using CCMLGen.py|contribute-modgen]]
+* [[Pull Requests|contibute-pull-request]
