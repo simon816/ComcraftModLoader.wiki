@@ -28,6 +28,9 @@ Create a mod file (don't specify extension, .cmod is added automatically)
 
 Click on the file to open it and start typing Javascript
 ![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen6.png)
+
 See [[View the API docs|develop-apidocs]] for all supported objects
 
+***
+**Mod Development Trail**  
 **[[Home|Home]] -> [[Getting Started|develop-get-started]] -> Using The IDE -> [[View the API docs|develop-apidocs]]**
