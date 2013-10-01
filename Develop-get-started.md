@@ -11,4 +11,6 @@ A compiled Javascript file is one that has been compiled by the MINIJOE compiler
 A mod info file is used to specify the name of the mod, its small description (full description NYI) and the path to the main 'class' in the Java package format like a MANIFEST.MF  
 More information can be found on [[Using The IDE|develop-using-ide]] next.
 
+***
+**Mod Development Trail**  
 **[[Home|Home]] -> Getting Started -> [[Using The IDE|develop-using-ide]]**
