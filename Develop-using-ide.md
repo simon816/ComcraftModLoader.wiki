@@ -17,6 +17,7 @@ In the ccmod.info file, Type 3 lines:
  1. Friendly mod name
  2. Sub text (Short description)
  3. path to the file to execute in format `package.name.modfile`
+
 ![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen3.png)
 
 Create a new package, use [Java package conventions](http://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
