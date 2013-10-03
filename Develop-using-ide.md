@@ -1,5 +1,5 @@
 # 1.2 Using the IDE  [Mod Development]
-The IDE can be found at [tools/ModEditor.jar](https://github.com/simon816/ComcraftModLoader/blob/master/tools/ModEditor.jar) and is recommended for developing Comcraft Mods.  
+The IDE can be found on the [downloads page](http://simon816.hostzi.com/dev/ComcraftML/downloads/) and is recommended for developing Comcraft Mods.  
 I should point out it is WIP (Work In Progress) and more features will be added as well as less bugs.  
 It is _slightly_ similar to Eclipse IDE as I have based it around that but lacks many features.
 
