@@ -15,12 +15,15 @@ Lets get straight in to the API. Be sure to check out [examples](https://github.
      arguments passed to the callback depend on what event it is
 
      For "World.Generate" , callback is called with the following arguments:
-       callback(boolean isFlat, ChunkGenerator chunkGenerator)
+       callback(Boolean isFlat, ChunkGenerator chunkGenerator)
        If isFlat == true then chunkGenerator is a ChunkGeneratorFlat
        Otherwise it is ChunkGeneratorNormal
 
      For "Render.Init" , callback is called with the following arguments:
        callback(Background background)
+
+     For "Game.Command" , callback is called with the following arguments:
+       callback(String command)
 ```
 ### Objects found in EventHandler callbacks
 **ChunkGenerator**
