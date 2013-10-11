@@ -1,4 +1,6 @@
 # 2.2 Test on your phone  [Mod Testing]
+If you haven't already, read [[Using The IDE|Develop-using-ide]] page.
+
 After packaging your mod, you can transfer the .mod file to your phone.  
 On your phone, you must have running Comcraft with Mod Loader 0.3 or higher and ran the app at least once to generate the comcraft directory (where texturepacks, world saves etc. go).  
 In the comcraft directory, there is a mods folder, open it and Copy your .mod file into it
