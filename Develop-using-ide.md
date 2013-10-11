@@ -1,36 +1,49 @@
 # 1.2 Using the IDE  [Mod Development]
-## PLEASE NOTE: IDE is going to change to become much better, but you can still get a feel for it now
+### PLEASE NOTE: This tutorial is based on IDE version 0.4 and above, if you have an older version you can download it (all existing mods will open but delete 'bin' folder and create 'res' folder)
+
 The IDE can be found on the [downloads page](http://simon816.hostzi.com/dev/ComcraftML/downloads/) and is recommended for developing Comcraft Mods.  
 I should point out it is WIP (Work In Progress) and more features will be added as well as less bugs.  
 It is _slightly_ similar to Eclipse IDE as I have based it around that but lacks many features.
 
 Hopefully most functionally will be self-explanatory but I'll run through a list of features.
 
-### Making a Hello World mod
+### Making a Hello World mod with custom language
 Open the IDE, it will prompt for a workspace directory - press OK when ready  
+You will see the welcome screen  
 Follow this image to create a new mod project:
-![New Project](http://simon816.hostzi.com/images/screenshots/comcraftML/screen1.png)
+![New Project](http://simon816.hostzi.com/dev/ComcraftML/screens/screen1.jpg)
+File names should follow [Java package conventions](http://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
 
-This then creates a set of files/folders and adds it to the mod list.
-![Project Created](http://simon816.hostzi.com/images/screenshots/comcraftML/screen2.png)
+This creates a set of files/folders and adds it to the mod list.  
+The main class is created and the Mod Descriptor is automatically opened  
+![Project Created](http://simon816.hostzi.com/dev/ComcraftML/screens/screen2.jpg)
 
-In the ccmod.info file, Type 3 lines:
- 1. Friendly mod name
- 2. Sub text (Short description)
- 3. path to the file to execute in format `package.name.modfile`
+Open the main 'class' (double click) and type code
+![Code Editor](http://simon816.hostzi.com/dev/ComcraftML/screens/screen3.jpg)  
+See [[View the API docs|develop-apidocs]] for all supported objects  
+**Note:** Press Save File. (It will also ask for saving when closing the IDE and when closing the file tab)
 
-![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen3.png)
+Now Lets create the file /lang/custom.lng  
+Right click on res, choose New Folder and type lang in the prompt  
+![New Folder](http://simon816.hostzi.com/dev/ComcraftML/screens/screen4.jpg)
 
-Create a new package, use [Java package conventions](http://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
-![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen4.png)
+Then do the same but choosing New File and enter custom.lng  
+![New File](http://simon816.hostzi.com/dev/ComcraftML/screens/screen5.jpg)  
+Because we are editing a file to load as a language, enter language syntax, see templates etc [here](http://www.getlocalization.com/comcraft/)  
 
-Create a mod file (don't specify extension, .cmod is added automatically)
-![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen5.png)
+Type what you want to put in the file, for languages - any missing translations default to English.
+![Edit Language File](http://simon816.hostzi.com/dev/ComcraftML/screens/screen6.jpg)
+Press Save File again for this file
 
-Click on the file to open it and start typing Javascript
-![Mod Info](http://simon816.hostzi.com/images/screenshots/comcraftML/screen6.png)
+Some features are not covered here, but right click on various elements on the navigation pane on the left to discover easy to use options.
 
-See [[View the API docs|develop-apidocs]] for all supported objects
+To package your mod into a .mod file click the Package Mod button (All files must be saved beforehand)
+![Package Mod](http://simon816.hostzi.com/dev/ComcraftML/screens/screen7.jpg)
+(Bug: the deployed directory is not added to the file list (it is there though), restart IDE to fix)
+
+Now your mod is packaged you can review the metadata for the .mod file by clicking on it.
+![Mod File](http://simon816.hostzi.com/dev/ComcraftML/screens/screen8.jpg)
+
 
 ***
 **Mod Development Trail**  
