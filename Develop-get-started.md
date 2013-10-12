@@ -7,8 +7,8 @@ You will need to know at least the basics of the JavaScript programming language
 **About the mod loader, and files used**  
 The mod loader uses a JavaScript parser called [MINIJOE](https://code.google.com/p/minijoe/), "Minimal Javascript Object Environment". It implements the ECMA-262 Standard except from [these differences](https://code.google.com/p/minijoe/wiki/DifferencesToJavasctipt).  
 Mod source code is identical to Javascript, but is conventionally saved with a .cmod extension ("Comcraft Mod").  
-A compiled Javascript file is one that has been compiled by the MINIJOE compiler, it is saved as a .ccm file ("Compiled Comcraft Mod").  
-A mod info file is used to specify the name of the mod, its small description (full description NYI) and the path to the main 'class' in the Java package format like a MANIFEST.MF  
+Since Comcraft Mod Loader 0.3 (IDE 0.4) all mod data is stored in a deployable .mod file. These files store all compiled source codes, the mod info (Metadata/Manifest whatever you call it), and all resources in a GZIP compressed format.
+
 More information can be found on [[Using The IDE|develop-using-ide]] next.
 
 ***
