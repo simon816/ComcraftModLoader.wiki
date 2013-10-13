@@ -24,6 +24,9 @@ Lets get straight in to the API. Be sure to check out [examples](https://github.
 
      For "Game.Command" , callback is called with the following arguments:
        callback(String command)
+
+     For "Language.List", no arguments are given but the callback must return a 2 element array of
+        [String languageName, String pathToLangFile]
 ```
 ### Objects found in EventHandler callbacks
 **ChunkGenerator**
@@ -42,7 +45,7 @@ Lets get straight in to the API. Be sure to check out [examples](https://github.
 **Background**
 ```javascript
     void  setColor(int RGBColor)
-      Sets the background to RGBColor, which should be 0xRRGGBB
+      Sets the background to RGBColor, which should be in the format 0xRRGGBB
     int   getColor()
       Gets the current color
 ```
