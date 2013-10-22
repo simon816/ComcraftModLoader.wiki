@@ -1,5 +1,5 @@
 # 1.2 Using the IDE  [Mod Development]
-### PLEASE NOTE: This tutorial is based on IDE version 0.4 and above, if you have an older version you can download it (all existing mods will open but delete 'bin' folder and create 'res' folder)
+### PLEASE NOTE: This tutorial is based on IDE version 0.4 and above, if you have an older version you can download the latest version. You should always use the latest IDE anyway, there will be bug fixes in later versions.
 
 The IDE can be found on the [downloads page](http://simon816.hostzi.com/dev/ComcraftML/downloads/) and is recommended for developing Comcraft Mods.  
 I should point out it is WIP (Work In Progress) and more features will be added as well as less bugs.  
@@ -39,7 +39,7 @@ Some features are not covered here, but right click on various elements on the n
 
 To package your mod into a .mod file click the Package Mod button (All files must be saved beforehand)
 ![Package Mod](http://simon816.hostzi.com/dev/ComcraftML/screens/screen7.jpg)
-(Bug: the deployed directory is not added to the file list (it is there though), restart IDE to fix)
+
 
 Now your mod is packaged you can review the metadata for the .mod file by clicking on it.
 ![Mod File](http://simon816.hostzi.com/dev/ComcraftML/screens/screen8.jpg)
