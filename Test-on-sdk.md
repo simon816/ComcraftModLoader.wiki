@@ -5,7 +5,7 @@ If you intend on using the SDK emulator standalone, then install Comcraft onto i
 Essentially you follow the same instructions as the [[previous page|test-on-device]].  
 I may add screenshots if it helps.
 
-For using the SDK with extending the mod loader, I'll write about it [[here|contribute-setup]].
+For using the SDK when extending the mod loader, I'll write about it [[here|contribute-setup]].
 ***
 **Mod Testing Trail**  
-**[[Home|Home]] -> [[Compile your mod|test-compile]] -> [[Test on your phone|test-on-device]] -> Test on the Oracle Java(TM) Platform Micro Edition SDK**
+**[[Home|Home]] -> [[Test on your phone|test-on-device]] -> Test on the Oracle Java(TM) Platform Micro Edition SDK**
