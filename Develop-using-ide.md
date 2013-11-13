@@ -1,6 +1,5 @@
 # 1.2 Using the IDE  [Mod Development]
-### PLEASE NOTE: This tutorial is based on IDE version 0.4 and above, if you have an older version you can download the latest version. You should always use the latest IDE anyway, there will be bug fixes in later versions.
-
+### Written for IDE 0.4 and above  
 The IDE can be found on the [downloads page](http://simon816.hostzi.com/dev/ComcraftML/downloads/) and is recommended for developing Comcraft Mods.  
 I should point out it is WIP (Work In Progress) and more features will be added as well as less bugs.  
 It is _slightly_ similar to Eclipse IDE as I have based it around that but lacks many features.
@@ -47,4 +46,4 @@ Now your mod is packaged you can review the metadata for the .mod file by clicki
 
 ***
 **Mod Development Trail**  
-**[[Home|Home]] -> [[Getting Started|develop-get-started]] -> Using The IDE -> [[View the API docs|develop-apidocs]]**
+**[[Home|Home]] -> [[Getting Started|develop-get-started]] -> Using The IDE -> [View the API docs](http://simon816.hostzi.com/dev/ComcraftML/doc/)**
