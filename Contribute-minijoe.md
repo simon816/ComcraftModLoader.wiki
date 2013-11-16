@@ -11,14 +11,14 @@ The class constructor must call the super constructor **first** like this `super
 OBJECT_PROTOTYPE is the [prototype](https://developer.mozilla.org/en-US/docs/prototype) the object inherits. For most of the time OBJECT_PROTOTYPE is used.  
 addNative adds a _function_ property to the object, the first parameter "log" is the javascript name for the function (i.e. `Console.log` or `Console['log']`. The second parameter is the identifier used in evalNative. **It must be >= to 100, the lower id's are reserved** and the third parameter is the expected number of arguments passed to the function (not strict).  
 evalNative is declared to handle function calls you can see on DebugConsole.java the parameters given and what is typically done with these parameters.  
-A switch-case chooses from the given `id` what to do **all** implementations of this function must include the following code at the end of their switch-case
+A switch-case chooses from the given `id` what to do. **All** implementations of this function must include the following code at the end of their switch-case
 ```java
         default:
             super.evalNative(id, stack, sp, parCount);
 ```
 You can see the function `log` runs this code: `System.out.println(stack.getObject(sp + 2));`  
 `sp + 2` is the location where the first argument is given.
-`sp + 3` up to `sp + 1 + parCount` are the parameters. Access them using `stack.get*(index)` where * is the types defined in JsArray.java
+`sp + 2` up to `sp + 1 + parCount` are the parameters. Access them using `stack.get*(index)` where * is the types defined in JsArray.java  
 If a function returns a value, use `stack.set*(sp)` again where * is the types defined in JsArray.java. It must be set on `sp` to return.
 
 
