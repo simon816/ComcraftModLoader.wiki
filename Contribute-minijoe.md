@@ -1,4 +1,4 @@
-# 4.3 Using MINIJOE [Contributing]
+# 4.2 Using MINIJOE [Contributing]
 MINIJOE "Minimal Javascript Object Environment" is the javascript engine that enables mods to work. I explain a bit about it on the [[Getting Started|develop-get-started]] page.
 
 The official Wiki for minijoe is on [code.google](http://code.google.com/p/minijoe/w/list)

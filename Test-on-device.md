@@ -1,4 +1,4 @@
-# 2.2 Test on your phone  [Mod Testing]
+# 2.1 Test on your phone  [Mod Testing]
 If you haven't already, read [[Using The IDE|Develop-using-ide]] page.
 
 After packaging your mod, you can transfer the .mod file to your phone.  

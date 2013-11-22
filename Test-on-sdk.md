@@ -1,4 +1,4 @@
-# 2.3 Test on the Micro Edition SDK [Mod Testing]
+# 2.2 Test on the Micro Edition SDK [Mod Testing]
 This is a similar process to the previous page where I went through how to put the mod onto a phone. For the SDK it is sightly more difficult.  
 If you intend on using the SDK emulator standalone, then install Comcraft onto it, and navigate to the filesystem directory. I will not go over how to set it up (for now anyway) but there are tutorials on using the SDK found on the [Oracle website](http://www.oracle.com/technetwork/java/javame/index.html). There are many questions asked about things on the SDK online, like [accessing the filesystem](http://stackoverflow.com/questions/11284501/).
 
