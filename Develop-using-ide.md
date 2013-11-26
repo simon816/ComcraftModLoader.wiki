@@ -19,7 +19,7 @@ The main class is created and the Mod Descriptor is automatically opened
 
 Open the main 'class' (double click) and type code
 ![Code Editor](http://simon816.hostzi.com/dev/ComcraftML/screens/screen3.jpg)  
-See [[View the API docs|develop-apidocs]] for all supported objects  
+See [View the API docs](http://simon816.hostzi.com/dev/ComcraftML/doc/) for all supported objects  
 **Note:** Press Save File. (It will also ask for saving when closing the IDE and when closing the file tab)
 
 Now Lets create the file /lang/custom.lng  
