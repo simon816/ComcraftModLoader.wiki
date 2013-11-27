@@ -5,6 +5,7 @@ The format for code that I am using (and have inherited from the original comcra
 * 256 character word-wrap
 * LF line endings (git should do this for you)
 * No warnings - fix any [Warnings] and [Errors] first
+
 Your commit(s) should breifly describe what you did and should follow how I have done mine (I don't want "Update xyz.java")
 
 Once all is ready, compare your revision and the current mainline revision and submit a pull request. I hope to easily merge it but be ready for any possible discussion first.
