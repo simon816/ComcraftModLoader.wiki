@@ -14,10 +14,10 @@ In the comcraft directory, there is a mods folder, open it and Copy your .mod fi
     /texturepacks
 ```
 Now run Comcraft as normal (close and reopen if running already) and your mod should appear in the mods menu option. Here's a screenshot of the Demo Mod made earlier appearing in the mods menu:  
-![Mod Screenshot](http://simon816.hostzi.com/dev/ComcraftML/screens/mobile1.jpg)
+![Mod Screenshot](http://www.simon816.com/project/comcraftml/wiki/demo_mod.jpg)
 
 To prove the Demo Mod has worked, here are 2 screenshots  
-![Language Mod](http://simon816.hostzi.com/dev/ComcraftML/screens/Mobile2.jpg)
+![Language Mod](http://www.simon816.com/project/comcraftml/wiki/language_list.jpg)
 
 
 ***
