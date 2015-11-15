@@ -8,7 +8,7 @@ You can also find information about how to contribute to this project.
 * **Developing Mods**
     * [[Getting Started|develop-get-started]]
     * [[Using the IDE|develop-using-ide]]
-    * [View the API docs](http://simon816.hostzi.com/dev/ComcraftML/doc/)
+    * [View the API docs](http://www.simon816.com/project/comcraftml/doc/)
 * **Testing Mods**
     * [[Test on your phone|test-on-device]]
     * [[Test on the Oracle Java(TM) Platform Micro Edition SDK|test-on-sdk]]
